@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karyawan</string>
+    <string name="app_subtitle">Portal Kehadiran &amp; Operasional Lapangan</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_absensi">Absensi</string>
+    <string name="tab_cuti">Cuti</string>
+    <string name="tab_patroli">Patroli</string>
+    <string name="tab_slip">Slip Gaji</string>
+    <string name="tab_approval">Approval</string>
+
+    <!-- Common -->
+    <string name="action_logout">Keluar</string>
+    <string name="action_refresh">Muat Ulang</string>
+    <string name="no_sites_assigned">Anda belum ditugaskan ke site manapun.</string>
+    <string name="label_site">Lokasi Site</string>
+    <string name="loading_session">Memuat sesi…</string>
+
+    <!-- Login -->
+    <string name="login_title">Masuk Akun Karyawan</string>
+    <string name="login_description">Gunakan NIP atau email dan PIN terdaftar untuk mulai mencatat kehadiran dan tugas lapangan.</string>
+    <string name="label_nip">NIP / Email</string>
+    <string name="label_pin">PIN / Password</string>
+    <string name="action_login">Masuk</string>
+    <string name="action_login_loading">Memproses…</string>
+
+    <!-- Absensi -->
+    <string name="absensi_title">Absensi Harian</string>
+    <string name="label_shift">Pilih Shift</string>
+    <string name="empty_shifts">Daftar shift belum tersedia.</string>
+    <string name="action_take_selfie">Ambil Foto Selfie</string>
+    <string name="action_retake_selfie">Foto Siap (Ambil Ulang)</string>
+    <string name="action_check_in">Check-in</string>
+    <string name="action_check_out">Check-out</string>
+    <string name="absensi_history_title">Riwayat Bulan Ini</string>
+    <string name="empty_attendance">Belum ada catatan absensi bulan ini.</string>
+    <string name="location_permission_rationale">Izin lokasi presisi diperlukan untuk verifikasi koordinat absensi.</string>
+
+    <!-- Cuti -->
+    <string name="cuti_title">Cuti &amp; Koreksi Absen</string>
+    <string name="label_leave_type">Jenis Pengajuan</string>
+    <string name="label_start_date">Tanggal Mulai (yyyy-MM-dd)</string>
+    <string name="label_end_date">Tanggal Selesai (kosongkan jika sehari)</string>
+    <string name="action_pick_date">Pilih Tanggal</string>
+    <string name="label_reason">Alasan</string>
+    <string name="action_pick_attachment">Lampiran (Opsional, mis. surat dokter)</string>
+    <string name="action_attachment_ready">Lampiran Terpilih (Ganti)</string>
+    <string name="action_submit_leave">Kirim Pengajuan</string>
+    <string name="cuti_history_title">Riwayat Pengajuan</string>
+    <string name="empty_leave">Belum ada riwayat pengajuan cuti atau koreksi.</string>
+
+    <!-- Patroli -->
+    <string name="patroli_title">Patroli Lapangan</string>
+    <string name="label_checkpoints">Titik Patroli</string>
+    <string name="empty_checkpoints">Tidak ada titik patroli untuk site ini.</string>
+    <string name="label_urgency">Tingkat Urgensi</string>
+    <string name="label_patrol_note">Catatan Temuan</string>
+    <string name="action_take_evidence">Ambil Foto Bukti</string>
+    <string name="action_retake_evidence">Foto Bukti Siap (Ambil Ulang)</string>
+    <string name="action_submit_patrol">Kirim Laporan</string>
+
+    <!-- Slip Gaji -->
+    <string name="slip_title">Slip Gaji</string>
+    <string name="empty_payslips">Belum ada slip gaji yang diterbitkan.</string>
+    <string name="label_basic_salary">Gaji Pokok</string>
+    <string name="label_allowance">Tunjangan</string>
+    <string name="label_shift_incentive">Insentif Shift</string>
+    <string name="label_deduction">Potongan</string>
+    <string name="label_net_salary">Total Bersih</string>
+
+    <!-- Approval -->
+    <string name="approval_title">Approval Center</string>
+    <string name="label_decision_note">Catatan Keputusan (Opsional)</string>
+    <string name="approval_attendance_section">Absensi Perlu Review</string>
+    <string name="approval_leave_section">Cuti / Izin Pending</string>
+    <string name="approval_patrol_section">Temuan Patroli Perlu Tindakan / Darurat</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_reject">Reject</string>
+    <string name="empty_approvals">Tidak ada pengajuan atau temuan yang menunggu review.</string>
+</resources>

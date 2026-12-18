@@ -1,0 +1,8 @@
+{
+  "name": "Karyawan",
+  "description": "Aplikasi absensi, cuti, patroli lapangan, slip gaji, dan approval karyawan terintegrasi Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
